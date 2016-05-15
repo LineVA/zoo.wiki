@@ -1,0 +1,2 @@
+* Create a new class in commandLine/commandImpl : it must implements the Command interface.
+* Add a new element to commands List in Command.java.
