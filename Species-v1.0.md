@@ -1,0 +1,105 @@
+vThe species presented in the first version are a pool of both well-known species but of more unusual species too. The goal is the players don't only choose familiar species but discover new one two. For example, if they want to add an hippo in their zoo, the can choose between the famous hippo and the pygmy hippo. Or, other example, the monkeys can't be summarized to the gorilla, the oranguta and the chimpanzee. There is gibbon, macaque, marmoset, tamarin... too. 
+
+The first version of the application will contain 100 species :
+* 15 monkeys :+1: 
+1. Gorilla
+2. Orangutan
+3. Baboon
+4. Marmoset 1
+5. Marmoset 2
+6. Chimpanzee
+7. Bonobo
+8. Tamarin 1
+9. Tamarin 2
+10. White-faced saki
+11. Mantled guereza
+12. Gibbon 1
+13. Gibbon 2
+14. Diana monkey
+15.?
+
+* Bovids
+1. Sitatunga
+2. Connochaetes gnou
+3. Blesbok
+4. Kalahari gemsbok
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+Felids :
+1. African lion
+2. Asian lion
+3. Snow leopard
+4. leopard 2
+5. Serval
+6. Cheetah
+7. Jaguar
+8. Tiger 1
+9. Lynx
+10.Manul
+
+* Carnivorous (no felids)
+1. Hyena
+2. Bush dog
+3. Meerkat
+4. Fennec
+5. African dog
+6. Wolf
+7. Lycaon
+8.
+9.
+10.
+
+* Bears :
+1. polar bear
+2. Brown bear
+3. Sloth bear
+
+Lemurs :
+1.
+2.
+3.
+4.
+5.
+
+Various :
+1. Asian elephant
+2. African elephant
+3. Guanaco
+4. Vicuna
+5. Ostrich
+6. Emu
+7. Rhea
+8. red panda
+9. Giant anteater
+10. Malasyan tapir
+11. Capybara
+12. Coati
+13. Bennett's wallaby
+14. Red kangourou
+15. Binturong
+16. Zebra
+17. Giraffe
+18. Rhino 1
+19. Rhino 2
+20. Porcupine
+21. Hippopotamus
+22. Pygmy hippopotamus
+23. American castor
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
