@@ -1,9 +1,9 @@
 vThe species presented in the first version are a pool of both well-known species but of more unusual species too. The goal is the players don't only choose familiar species but discover new one two. For example, if they want to add an hippo in their zoo, the can choose between the famous hippo and the pygmy hippo. Or, other example, the monkeys can't be summarized to the gorilla, the oranguta and the chimpanzee. There is gibbon, macaque, marmoset, tamarin... too. 
 
 The first version of the application will contain 100 species :
-* 15 monkeys :+1: 
-1. Gorilla
-2. Orangutan
+* 15 monkeys 
+    1. Gorilla
+    2. Orangutan
 3. Baboon
 4. Marmoset 1
 5. Marmoset 2
