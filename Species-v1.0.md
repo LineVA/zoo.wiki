@@ -23,12 +23,12 @@ The first version of the application will contain 100 species :
     2. Connochaetes gnou
     3. Blesbok
     4. Kalahari gemsbok
-    5.
-    6.
-    7.
-    8.
-    9.
-    10.
+    5. Black wildebeest
+    6.Bongo
+    7. Buffon's kob
+    8.Coke's hartebeest
+    9.Phillippine spotted deer
+    10.Waterbuck
     11.
     12.
     13.
@@ -55,7 +55,7 @@ The first version of the application will contain 100 species :
     5. African dog
     6. Wolf
     7. Lycaon
-    8.    
+    8. Maned wolf  
     9.
     10.
 
@@ -95,8 +95,8 @@ The first version of the application will contain 100 species :
     21. Hippopotamus
     22. Pygmy hippopotamus
     23. American castor
-    24.
-    25.
+    24. Red fox
+    25. 
     26.
     27.
     28.
