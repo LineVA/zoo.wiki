@@ -1,1 +1,1 @@
-Please, see the following file : (list of commands)[https://github.com/LineVA/zoo/blob/master/zoo/doc/man/cmdLines]
+Please, see the following file : [list of commands](https://github.com/LineVA/zoo/blob/master/zoo/doc/man/cmdLines)
