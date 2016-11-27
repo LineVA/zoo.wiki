@@ -81,7 +81,7 @@ The first version of the application will contain 100 species :
     7. Rhea
     8. Red panda
     9. Giant anteater
-    10. Malasyan tapir
+    10. Malayan tapir
     11. Capybara
     12. Coati
     13. Bennett's wallaby
