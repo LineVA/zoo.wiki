@@ -2,7 +2,7 @@ vThe species presented in the first version are a pool of both well-known specie
 
 The first version of the application will contain 100 species :
 * 15 monkeys 
-    1. Gorilla
+    1. Gorilla 
     2. Orangutan
     3. Baboon
     4. Marmoset 1
@@ -11,15 +11,15 @@ The first version of the application will contain 100 species :
     7. Bonobo
     8. Tamarin 1
     9. Tamarin 2
-    10. White-faced saki
-    11. Mantled guereza
+    10. White-faced saki (146 days)
+    11. Mantled guereza (6 months)
     12. Gibbon 1
     13. Gibbon 2
-    14. Diana monkey
-    15. Bear macaca
+    14. Diana monkey (5 months)
+    15. Bear macaca (177 days)
 
 * Bovids
-    1. Sitatunga
+    1. Sitatunga (
     2. Connochaetes gnou
     3. Blesbok
     4. Kalahari gemsbok
@@ -36,16 +36,16 @@ The first version of the application will contain 100 species :
     15.
 
 * Felids :
-    1. African lion
+    1. African lion (3.5 months)
     2. Asian lion
-    3. Snow leopard
+    3. Snow leopard (90 -105 days)
     4. leopard 2
-    5. Serval
-    6. Cheetah
-    7. Jaguar
+    5. Serval (65 - 75 days)
+    6. Cheetah (9à - 95 days)
+    7. Jaguar (91 - 111 days)
     8. Tiger 1
-    9. Lynx
-    10.Manul
+    9. Lynx 
+    10.Manul (75 days)
 
 * Carnivorous (no felids)
     1. Hyena
