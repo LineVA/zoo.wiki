@@ -2,21 +2,21 @@ vThe species presented in the first version are a pool of both well-known specie
 
 The first version of the application will contain 100 species :
 * 15 monkeys 
-    1. Gorilla 
-    2. Orangutan
+    1. Western gorilla -- done 
+    2. Bornean orangutan -- done
     3. Baboon
-    4. Marmoset 1
-    5. Marmoset 2
-    6. Chimpanzee
-    7. Bonobo
-    8. Tamarin 1
-    9. Tamarin 2
-    10. White-faced saki (146 days)
-    11. Mantled guereza (6 months)
-    12. Gibbon 1
-    13. Gibbon 2
-    14. Diana monkey (5 months)
-    15. Bear macaca (177 days)
+    4. Geoffroy's marmoset -- done
+    5. Goeldi's marmoset -- done
+    6. Common chimpanzee -- done
+    7. Bonobo -- done
+    8. Golden-headed tamarin -- done
+    9. Emperor tamarin -- done
+    10. White-faced saki -- done
+    11. Mantled guereza --done
+    12. Lar gibbon -- done
+    13. yellow-cheeked gibbon -- done
+    14. Diana monkey -- done
+    15. Bear macaca -- done
 
 * Bovids
     1. Sitatunga (
