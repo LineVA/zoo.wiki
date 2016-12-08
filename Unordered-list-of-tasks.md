@@ -1,0 +1,7 @@
+- Continents dans l'ordre alphabétique
+- Durée de gestation pour toutes les espèces
+- Ajout des espèces manquantes
+- finir les tutoriels
+- reprendre la GUI (mode plein écran, suppression des invites de commandes)
+- problèmes de gestion du changement de langue
+- gestion du choix des prénoms pour les naissances
